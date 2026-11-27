@@ -1,3 +1,2 @@
-sk=git status --porcelain
-
-echo "$sk"
+status=$(git  status --porcelain)
+echo "$status"
