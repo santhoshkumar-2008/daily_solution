@@ -6,6 +6,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0055-jump-game) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0860-lemonade-change) |
 ## Two Pointers
@@ -17,6 +18,7 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0055-jump-game) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0455-assign-cookies](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0860-lemonade-change) |
 ## Sorting
@@ -32,4 +34,5 @@
 | ------- |
 | [0045-jump-game-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0055-jump-game) |
+| [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 <!---LeetCode Topics End-->
