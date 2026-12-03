@@ -1,18 +1,18 @@
 class Solution {
 public:
-    vector<vector<int>> shiftGrid(vector<vector<int>>& g, int s) {
-        int n = g.size();
-        int m = g[0].size();
-        int total = n * m;
-        s %= total;                       // shifting by total changes nothing
+    vector<vector<int>> shiftGrid(vector<vector<int>>& grid, int k) {
+        int m = grid.size(), n = grid[0].size();
+        vector<vector<int>> ans(m, vector<int>(n));
 
-        vector<vector<int>> res(n, vector<int>(m));
-        for (int i = 0; i < n; i++) {
-            for (int j = 0; j < m; j++) {
-                int idx = (i * m + j + s) % total;   // new flat position
-                res[idx / m][idx % m] = g[i][j];     // back to row/col
+        k %= (m * n);
+
+        for (int i = 0; i < m; i++) {
+            for (int j = 0; j < n; j++) {
+                int idx = (i * n + j + k) % (m * n);
+                ans[idx / n][idx % n] = grid[i][j];
             }
         }
-        return res;
+
+        return ans;
     }
 };
