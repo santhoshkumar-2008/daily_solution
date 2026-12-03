@@ -1,6 +1,8 @@
 class Solution {
 public:
     int longestConsecutive(vector<int>& nums) {
+        if (nums.empty()) return 0;
+
         unordered_set<int> s(nums.begin(),nums.end());
         int b=0;
         for(int x : s)
