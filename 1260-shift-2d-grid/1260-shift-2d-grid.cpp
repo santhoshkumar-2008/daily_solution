@@ -3,6 +3,7 @@ public:
     vector<vector<int>> shiftGrid(vector<vector<int>>& g, int s) {
         int n =g.size();
         int m = g[0].size();
+        s = s % (n * m) ;
         for(int i=0;i<s;i++)
         {
             int sk = g[n-1][m-1];
