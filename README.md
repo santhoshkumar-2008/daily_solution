@@ -12,6 +12,7 @@
 | [0380-insert-delete-getrandom-o1](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0380-insert-delete-getrandom-o1) |
 | [0455-assign-cookies](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0860-lemonade-change) |
+| [1260-shift-2d-grid](https://github.com/santhoshkumar-2008/daily_solution/tree/master/1260-shift-2d-grid) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,10 +43,12 @@
 |  |
 | ------- |
 | [0289-game-of-life](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0289-game-of-life) |
+| [1260-shift-2d-grid](https://github.com/santhoshkumar-2008/daily_solution/tree/master/1260-shift-2d-grid) |
 ## Simulation
 |  |
 | ------- |
 | [0289-game-of-life](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0289-game-of-life) |
+| [1260-shift-2d-grid](https://github.com/santhoshkumar-2008/daily_solution/tree/master/1260-shift-2d-grid) |
 ## Hash Table
 |  |
 | ------- |
