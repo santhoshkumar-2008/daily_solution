@@ -1,27 +1,33 @@
 class RandomizedSet {
 public:
-    unordered_set<int> s;
+    unordered_map<int,int> mp;
+    vector<int> v;
     RandomizedSet() {
         
     }
     
     bool insert(int val) {
-        if(s.count(val))
+        if(mp.count(val))
            return false;
-        s.insert(val);
+        v.push_back(val);
+        mp[val] = v.size()-1;
         return true;
     }
     
     bool remove(int val) {
-        if(!s.count(val))
+        if(!mp.count(val))
            return false;
-        s.erase(val);
+        int ind = mp[val];
+        int ls = v.back();
+        v[ind] = ls;
+        mp[ls] = ind;
+        v.pop_back();
+        mp.erase(val);
         return true;        
     }
     
     int getRandom() {
-        vector<int> v(s.begin(),s.end());
-          int r = rand() % s.size();
+          int r = rand() % v.size();
           return v[r];
 
     }
