@@ -7,13 +7,13 @@ int main()
     for(char ch:s)
     {
         char c = tolower(ch);
-        if( c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u')
+        if( c == 'a' || c == 'e' || c == 'i' || c == 'o' || c == 'u' || c == 'y')
         {
-            
+            continue;
         }
         else
         {
-            ans = ans + '.'+ch;
+            ans = ans + '.'+c;
         }
     }
     cout<<ans;
