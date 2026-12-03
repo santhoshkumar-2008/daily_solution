@@ -9,6 +9,7 @@
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0128-longest-consecutive-sequence) |
 | [0289-game-of-life](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0289-game-of-life) |
+| [0380-insert-delete-getrandom-o1](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0380-insert-delete-getrandom-o1) |
 | [0455-assign-cookies](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0455-assign-cookies) |
 | [0860-lemonade-change](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0860-lemonade-change) |
 ## Two Pointers
@@ -49,8 +50,21 @@
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0128-longest-consecutive-sequence) |
+| [0380-insert-delete-getrandom-o1](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0380-insert-delete-getrandom-o1) |
 ## Union-Find
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0128-longest-consecutive-sequence) |
+## Math
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0380-insert-delete-getrandom-o1) |
+## Design
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0380-insert-delete-getrandom-o1) |
+## Randomized
+|  |
+| ------- |
+| [0380-insert-delete-getrandom-o1](https://github.com/santhoshkumar-2008/daily_solution/tree/master/0380-insert-delete-getrandom-o1) |
 <!---LeetCode Topics End-->
