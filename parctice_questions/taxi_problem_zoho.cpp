@@ -1,7 +1,7 @@
 #include<iostream>
 #include<vector>
 using namespace std;
-int total_taxis = 4;
+int total_taxis = 3;
 
 //taxi class
 class Taxi{
@@ -29,6 +29,7 @@ void create_taxi()
 {
   taxis.emplace_back(total_taxis);
   total_taxis++;
+  cout<<taxis[total_taxis-1].id<<endl;
 }
 Taxi& taxibook(char ch)
 {
@@ -47,7 +48,7 @@ Taxi& taxibook(char ch)
 
 int main()
 {
-  for(int i=1;i<=4;i++)
+  for(int i=1;i<=2;i++)
   {
     taxis.emplace_back(i);
   }
@@ -69,6 +70,10 @@ int main()
        temps.place = di;
        cout<<"Taxi id :"<<temps.id<<" Booked."<<endl;
        cout<<temps.money<<endl;
+    }
+    if(c == 2)
+    {
+        create_taxi();
     }
   }while(c != 10);
   return 0;
