@@ -9,14 +9,17 @@ int main()
     {
         cin>>temp;
         temp = temp - b;
-        mode = temp % b;
         if(temp > 0)
         {
+          mode = temp / b;
+          cout<<mode<<endl;
           if(modemax <=  mode)
           {
             modemax = mode;
             //maxs = temp;
             in = i;
+            cout<<in<<" "<<modemax<<endl;
+            
           }
         }
     }
