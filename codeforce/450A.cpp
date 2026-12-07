@@ -4,10 +4,21 @@ int main()
 {
     int a,b;
     cin>>a>>b;
-    int temp,maxs=0,in=0;
-    for(int i=0;i<a;i++)
+    int temp,maxs=0,in=a,mode=0,modemax = -1;
+    for(int i=1;i<=a;i++)
     {
         cin>>temp;
-        temp = temp - 
+        temp = temp - b;
+        mode = temp % b;
+        if(temp > 0)
+        {
+          if(modemax <=  mode)
+          {
+            modemax = mode;
+            //maxs = temp;
+            in = i;
+          }
+        }
     }
+    cout<<in;
 }
