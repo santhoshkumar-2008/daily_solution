@@ -16,9 +16,9 @@ public:
     place = 'A';
     money =0;
   }
-  void claculate_money(char end_place)
+  void claculate_money(char start_place,char end_place)
   {
-     int temp = abs(end_place - place) * 15;
+     int temp = abs(end_place - start_place) * 15;
      money = money + (500 + (temp - 5)*10);
   }
   int distention(char dis) {return abs(dis - place); }
@@ -30,13 +30,13 @@ void create_taxi()
   taxis.emplace_back(total_taxis);
   total_taxis++;
 }
-Taxi& taxibook(char ch,char st)
+Taxi& taxibook(char ch)
 {
     Taxi temp(-1);
     int t=0;
     for(int i = 0;i < taxis.size();i++)
     {
-       if((i == 0 && taxis[i].distention(ch) != 0) || (temp.distention(ch) > taxis[i].distention(ch) && taxis[i].distention(ch) != 0) || (temp.distention(ch) == taxis[i].distention(ch) && taxis[i].distention(ch) != 0) && temp.money > taxis[i].money)
+       if(i == 0 || temp.distention(ch) > taxis[i].distention(ch)  || temp.distention(ch) == taxis[i].distention(ch) && temp.money > taxis[i].money)
        {
           temp = taxis[i];
           t=i;
@@ -58,15 +58,15 @@ int main()
     cin>>c;
     if(c == 1)
     {
-       cout<<"Enter the distination:";
-       char ch;
-       cin>>ch;
        cout<<"Enter the Start:";
        char st;
        cin>>st;
-       Taxi& temps = taxibook(ch,st);
-       temps.claculate_money(ch);
-       temps.place = ch;
+       cout<<"Enter the distination:";
+       char di;
+       cin>>di;
+       Taxi& temps = taxibook(st);
+       temps.claculate_money(st,di);
+       temps.place = di;
        cout<<"Taxi id :"<<temps.id<<" Booked."<<endl;
        cout<<temps.money<<endl;
     }
