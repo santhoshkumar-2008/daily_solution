@@ -2,7 +2,6 @@
 #include<vector>
 using namespace std;
 int total_taxis = 4;
-vector<Taxi> taxis;
 
 //taxi class
 class Taxi{
@@ -11,9 +10,9 @@ public:
   int money;
   int id;
   char place;
-  Taxi(int id)
+  Taxi(int ids)
   {
-    this->id = id;
+    id = ids;
     place = 'A';
     money =0;
   }
@@ -24,15 +23,17 @@ public:
   }
   int distention(char dis) {return abs(dis - place); }
 };
+
+vector<Taxi> taxis;
 void create_taxi()
 {
   taxis.emplace_back(total_taxis);
   total_taxis++;
 }
-Taxi taxibook(char ch)
+Taxi& taxibook(char ch)
 {
-    Taxi temp(0);
-    for(int i = 1;i<taxis.size();i++)
+    Taxi& temp = taxis;
+    for(int i = 1;i < taxis.size();i++)
     {
        if(i == 1 || temp.distention(ch) > taxis[i].distention(ch) || (temp.distention(ch) == taxis[i].distention(ch) && temp.money > taxis[i].money))
        {
@@ -63,7 +64,7 @@ int main()
        temps = taxibook(ch);
        temps.claculate_money(ch);
        temps.place = ch;
-       cout<<"Taxi id :"<<temps.id<<"Booked."<<endl;
+       cout<<"Taxi id :"<<temps.id<<" Booked."<<endl;
        cout<<temps.money<<endl;
     }
   }while(c != 10);
