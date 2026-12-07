@@ -30,7 +30,7 @@ void create_taxi()
   taxis.emplace_back(total_taxis);
   total_taxis++;
 }
-Taxi& taxibook(char ch)
+Taxi& taxibook(char ch,char st)
 {
     Taxi temp(-1);
     int t=0;
@@ -61,8 +61,10 @@ int main()
        cout<<"Enter the distination:";
        char ch;
        cin>>ch;
-       
-       Taxi& temps = taxibook(ch);
+       cout<<"Enter the Start:";
+       char st;
+       cin>>st;
+       Taxi& temps = taxibook(ch,st);
        temps.claculate_money(ch);
        temps.place = ch;
        cout<<"Taxi id :"<<temps.id<<" Booked."<<endl;
