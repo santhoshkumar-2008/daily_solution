@@ -50,8 +50,22 @@ int main()
     taxis.emplace_back(i);
   }
   char ch;
-  cout<<"Enter the distination:";
-  cin>>ch;
-  t1.claculate_money(ch);
-  cout<<t1.money<<endl;
+  int c;
+  do{
+    cout<<"ENTER YOUR CHOICE:";
+    cin>>c;
+    if(c == 1)
+    {
+       cout<<"Enter the distination:";
+       char ch;
+       cin>>ch;
+       Taxi temps(0);
+       temps = taxibook(ch);
+       temps.claculate_money(ch);
+       temps.place = ch;
+       cout<<"Taxi id :"<<temps.id<<"Booked."<<endl;
+       cout<<temps.money<<endl;
+    }
+  }while(c != 10);
+  return 0;
 }
