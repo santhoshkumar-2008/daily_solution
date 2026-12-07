@@ -1,6 +1,7 @@
 #include<iostream>
+#include<vector>
 using namespace std;
-
+int const total_taxis = 4;
 
 //taxi class
 class Taxi{
@@ -8,13 +9,12 @@ class Taxi{
 public:
   int money=0;
   char place;
-  void claculate_money(char distination)
+  void claculate_money(char end_place)
   {
-     int temp = abs(distination - place) * 15;
+     int temp = abs(end_place - place) * 15;
      money = money + (500 + (temp - 5)*10);
   }
-  
-
+  int distention(char dis) {return abs(dis - place); }
 };
 int main()
 {
