@@ -6,8 +6,8 @@ int main()
 {
     int a,b;
     cin>>a>>b;
-    int maxs;
-    int arr[a];
+    double maxs;
+    double arr[a];
     for(int i=0;i< a;i++)
     {
       cin>>arr[i];
@@ -16,9 +16,9 @@ int main()
     maxs = arr[0];
     for(int i=1;i<a;i++)
     {
-        maxs = max(maxs,arr[i] - arr[i-1]);
+        maxs = max(maxs,(arr[i] - arr[i-1])/2);
     }
     maxs = max(maxs,b - arr[a-1]);
-    cout<<firxmaxs/2;
+    cout<<fixed<<setprecision(10)<<maxs;
 
 }
