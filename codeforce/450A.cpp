@@ -1,4 +1,5 @@
 #include<iostream>
+#include<vector>
 using namespace std;
 int main()
 {
@@ -12,13 +13,11 @@ int main()
         if(temp > 0)
         {
           mode = temp / b;
-          cout<<mode<<endl;
+          mode += (temp % b != 0) ? 1 : 0;
           if(modemax <=  mode)
           {
             modemax = mode;
-            //maxs = temp;
             in = i;
-            cout<<in<<" "<<modemax<<endl;
             
           }
         }
