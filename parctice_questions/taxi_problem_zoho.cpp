@@ -32,20 +32,23 @@ void create_taxi()
 }
 Taxi& taxibook(char ch)
 {
-    Taxi& temp = taxis;
+    Taxi temp(-1);
+    int t;
     for(int i = 1;i < taxis.size();i++)
     {
        if(i == 1 || temp.distention(ch) > taxis[i].distention(ch) || (temp.distention(ch) == taxis[i].distention(ch) && temp.money > taxis[i].money))
        {
+          
           temp = taxis[i];
+          t=i;
+          cout<<taxis[t].id<<endl;
        }
     }
-    return temp;
+    return taxis[t];
 }
 
 int main()
 {
-  Taxi t1(1);
   for(int i=1;i<=4;i++)
   {
     taxis.emplace_back(i);
@@ -60,8 +63,8 @@ int main()
        cout<<"Enter the distination:";
        char ch;
        cin>>ch;
-       Taxi temps(0);
-       temps = taxibook(ch);
+       
+       Taxi& temps = taxibook(ch);
        temps.claculate_money(ch);
        temps.place = ch;
        cout<<"Taxi id :"<<temps.id<<" Booked."<<endl;
