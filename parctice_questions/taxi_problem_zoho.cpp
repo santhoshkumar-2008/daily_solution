@@ -29,7 +29,7 @@ void create_taxi()
 {
   taxis.emplace_back(total_taxis);
   total_taxis++;
-  cout<<taxis[total_taxis-1].id<<endl;
+  cout<<taxis[total_taxis-2].id<<endl;
 }
 Taxi& taxibook(char ch)
 {
