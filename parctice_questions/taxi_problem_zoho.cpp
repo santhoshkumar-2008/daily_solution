@@ -33,15 +33,13 @@ void create_taxi()
 Taxi& taxibook(char ch)
 {
     Taxi temp(-1);
-    int t;
-    for(int i = 1;i < taxis.size();i++)
+    int t=0;
+    for(int i = 0;i < taxis.size();i++)
     {
-       if(i == 1 || temp.distention(ch) > taxis[i].distention(ch) || (temp.distention(ch) == taxis[i].distention(ch) && temp.money > taxis[i].money))
+       if((i == 0 && taxis[i].distention(ch) != 0) || (temp.distention(ch) > taxis[i].distention(ch) && taxis[i].distention(ch) != 0) || (temp.distention(ch) == taxis[i].distention(ch) && taxis[i].distention(ch) != 0) && temp.money > taxis[i].money)
        {
-          
           temp = taxis[i];
           t=i;
-          cout<<taxis[t].id<<endl;
        }
     }
     return taxis[t];
