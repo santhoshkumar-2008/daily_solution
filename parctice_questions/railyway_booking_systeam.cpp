@@ -21,6 +21,8 @@ public:
 };
 class ticket_booking : public Passenger{
 public:
+  unordered_map<int,Passenger> allaction;
+  vector<
    
 };
 using namespace std;
