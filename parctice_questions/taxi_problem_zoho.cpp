@@ -3,7 +3,7 @@
 using namespace std;
 int total_taxis = 3;
 
-//taxi class
+//Taxi class
 class Taxi{
   
 public:
@@ -24,6 +24,7 @@ public:
   int distention(char dis) {return abs(dis - place); }
 };
 
+
 vector<Taxi> taxis;
 void create_taxi()
 {
@@ -31,6 +32,9 @@ void create_taxi()
   total_taxis++;
   cout<<taxis[total_taxis-2].id<<endl;
 }
+
+
+
 Taxi& taxibook(char ch)
 {
     Taxi temp(-1);
@@ -45,6 +49,9 @@ Taxi& taxibook(char ch)
     }
     return taxis[t];
 }
+
+
+
 
 int main()
 {
