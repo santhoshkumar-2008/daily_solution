@@ -39,7 +39,6 @@ public:
     }
 
     void book(string name, int age, char gender, string pref) {
-
         Passenger p(idCounter, name, age, gender, pref);
 
         if (age < 5) {
