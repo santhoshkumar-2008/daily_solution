@@ -8,6 +8,14 @@ public:
   int age;
   int berth_id;
   string name,gender,current_status;
+  bool child;
+  Passenger(string name,int age,string gender,bool child)
+  {
+    this->age = age;
+    this->child = child;
+    this->name = name;
+    this->gender = gender;
+  }
 };
 class ticket{
 private:
@@ -26,16 +34,27 @@ public:
   vector<Passenger>all;
   queue<Passenger> rac;
   queue<Passenger>wl;
+  int id_counter;
   ticket_booking()
   {
     alloca["L" ] = 18;
     alloca["M"] = 18;
     alloca["U"] = 18;
     alloca["SU"] = 9;
-    int id_counter =1;
+     id_counter =1;
   }
 
-  void booking(string name,int age,string pref,)
+  void booking(string name,int age,string pref,string gender,bool child)
+  {
+     Passenger P(name,age,gender,child);
+
+     if(age < 5)
+     {
+      P.current_status = "CHILD";
+      cout << "Ticket ID " << id_counter++ << " (child, no berth)\n";
+      return;
+     }
+  }
 
    
 };
