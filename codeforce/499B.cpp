@@ -8,6 +8,7 @@ int main()
     cin>>a>>b;
     unordered_map<string,string> mp; 
     string s,temp,t;
+    cin.ignore();
     while(b--)
     {
         getline(cin,s);
@@ -15,10 +16,8 @@ int main()
         ss >> temp;
         ss >> t;
         mp[temp] = t;
-        cout<<mp[temp]<<endl;
     }
     getline(cin,s);
-    cout<<s;
     stringstream ss(s);
     while(ss >> temp)
     {
