@@ -19,9 +19,14 @@ public:
   void claculate_money(char start_place,char end_place)
   {
      int temp = abs(end_place - start_place) * 15;
-     money = money + (500 + (temp - 5)*10);
+     money = money + (100 + (temp - 5)*10);
   }
   int distention(char dis) {return abs(dis - place); }
+};
+
+//booking class
+class booking{
+  
 };
 
 
