@@ -19,10 +19,9 @@ public:
   int RAC = 18;
   int waiting_list = 10;
 };
-class ticket_booking{
+class ticket_booking : public Passenger{
 public:
-  
-    
+   
 };
 using namespace std;
 int main()
