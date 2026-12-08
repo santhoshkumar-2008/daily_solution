@@ -1,4 +1,4 @@
-lass Solution {
+class Solution {
 public:
     int minimumAverageDifference(vector<int>& nums) {
         int n = nums.size();
