@@ -13,6 +13,7 @@ int main()
         if(sum % 90 == 0)
         {
             maxsum = sum;
+            cout<<maxsum;
         }
         if(t == 5) f++;
         else z++;
