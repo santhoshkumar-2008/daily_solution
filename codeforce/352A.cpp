@@ -24,7 +24,7 @@ int main()
         cout<<0;
         return 0;
     }
-    else if(z == 0)
+    else if( z == 0)
     {
         cout<<-1;
         return 0;
