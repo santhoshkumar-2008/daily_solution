@@ -10,13 +10,13 @@ int main()
     {
         cin>>t;
         sum+=t;
-        if(sum % 90 == 0)
+        if(sum % 9 == 0)
         {
             maxsum = sum;
-            cout<<maxsum;
         }
-        if(t == 5) f++;
-        else z++;
+        if(t == 5) {f++;}
+
+        else {z++;}
     }
     t = maxsum / 5;
     if(maxsum == 0 && z >=1 )
@@ -24,7 +24,7 @@ int main()
         cout<<0;
         return 0;
     }
-    else if(maxsum == 0 && z == 0)
+    else if(z == 0)
     {
         cout<<-1;
         return 0;
