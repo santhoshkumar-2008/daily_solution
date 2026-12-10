@@ -18,12 +18,19 @@ int main()
         }
     }
     int temp,t;
-    double 
+    double sk;
     cin>>temp;
     for(int i = 0;i<temp;i++)
     {
         cin>>t;
-
+       sk = sqrt(t);
+       if(sk * sk == t && prime[sk])
+       {
+        cout<<"YES"<<endl;
+       }
+       else{
+        cout<<"NO"<<endl;
+       }
     }
     return 0;
 } 
