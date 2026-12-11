@@ -6,11 +6,6 @@ int main() {
     cin>>a>>b;
      if(b % a == 0)
      {
-       if(a  == b)
-       {
-          cout<<0;
-          return 0;
-       }
        int m = b / a;
        while(m % 2 == 0)
        {
