@@ -6,8 +6,7 @@ int main() {
      int a,b,i;
      cin>>a>>b;
      int sum =0,maxsum = 0,k = 1;
-     //vector<int> arr(a);
-     int arr[a];
+     vector<int> arr(a);
      for(i =0;i<a;i++)
      {
           cin>>arr[i];
@@ -18,7 +17,7 @@ int main() {
           cout<<sum<<endl;
      }
      maxsum = sum;
-     i = 1;
+     i = b;
      while(i < a)
      {
        sum+=arr[i];
