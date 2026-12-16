@@ -79,11 +79,26 @@ public:
       else{ return;}
     }
   }
-  void right(){
-   if()
+  void rightup(){
+   while(1){
+   if(s -1 != 0 && k +1 != n-1){
    arr[s][k] = ' ';
    arr[s-1][k + 1] = 'O';
+   s--;k++;print();
+   }
+   else {print();return;}
+}
   }
+void leftdown()
+{
+   while(1){
+   if(s -1 != 0 && k -1 != 0){
+   arr[s][k] = ' ';
+   arr[s-1][k - 1] = 'O';
+   s--;k--;print();
+   }
+   else {print();return;}
+}
   void st(){up();}
 };
 int main() {
@@ -102,8 +117,6 @@ int main() {
   b.bricks_constrct(x,y);
  } */
  b.print();
-b.st();
-b.st();
-b.st();
+b.rightup();
     return 0;
 }
