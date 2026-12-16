@@ -14,8 +14,8 @@ public:
         for(int j =0;j<n;j++)
         {
            if(i ==0 || j == 0||i == n-1 || j == n-1)
-              arr[i][j] = 'W';
-            else if(i == n -2 && i /2 == j)
+              arr[i][j] = 'w';
+            else if(i == n -2 && n /2 == j)
                arr[i][j] = 'O';
             else 
               arr[i][j] = ' ';
@@ -28,17 +28,23 @@ public:
     {
         for(int j =0;j<n;j++)
         {
-           cout<<arr[i][j];
+           cout<<arr[i][j]<<" ";
         }
         cout<<endl;
     }
   }
 };
 int main() {
- int n;
+ int n,x,y;
  cout<<"ENTER THE MATRIX SIZE:";
  cin>>n;
  Brick b(n);
+ cout<<"ENTER THE NUMBER BRICKS:";
+ cin>>n;
+ for(int i=1;i<=n;i++)
+ {
+  cout<<"ENTER THE X CORRTINATE FOR "<<i<<"BRICK:";
+ }
  b.print();
     return 0;
 }
