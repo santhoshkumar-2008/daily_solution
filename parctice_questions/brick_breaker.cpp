@@ -63,7 +63,7 @@ public:
          s++;
       }
       else{
-      if(arr[s][k] != 'w')  {arr[s+1][k] =' '; ;}
+      if(arr[s+1][k] != 'w')  arr[s+1][k] =' ';
       if(arr[s-1][k] == 'w') f = false;
       arr[s][k] = 'O';
       print(); 
@@ -72,10 +72,10 @@ public:
     }
     else
    {
-     if(arr[s + 1][k] == 'w') return;
-      arr[s][k] = '0';
-      if(arr[s-1][k] != '1') arr[s-1][k] = ' ';
+      arr[s][k] = 'O';
+      arr[s-1][k] = ' ';
       print();
+      if(arr[s + 1][k] == 'w') {arr[s-1][k] = ' ';return;}
       s++;
    }
    }
@@ -99,6 +99,6 @@ int main() {
  } */
 // b.print();
  b.st();
-// b.st();
+b.st();
     return 0;
 }
