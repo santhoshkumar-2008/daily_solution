@@ -25,6 +25,7 @@ public:
               arr[i][j] = ' ';
         }
     }
+    arr[2][2] ='1';arr[2][3] = '1';arr[2][4] = '1';arr[3][2] = '1';arr[3][3] = '1';arr[3][4] = '1';
 
   }
   void bricks_constrct(int x,int y)
@@ -41,22 +42,32 @@ public:
         }
         cout<<endl;
     }
+    cout<<endl;
   }
   void st()
   {
+   bool f = true;
     while(1)
     {
+      if(f){
       if(arr[s][k] == '1')
       {
          arr[s][k] = 'O';
+         arr[s+1][k] = ' ';
          print();
          return;
       }
-      arr[s][k] =' ';
+      if(arr[s+1][k] != 'w')  arr[s+1][k] =' ';
       arr[s][k] = 'O';
       print(); 
       s--;
     }
+    else
+   {
+     
+   }
+   }
+   
   }
 };
 int main() {
@@ -64,7 +75,7 @@ int main() {
  cout<<"ENTER THE MATRIX SIZE:";
  cin>>n;
  Brick b(n);
- cout<<"ENTER THE NUMBER BRICKS:";
+ /*cout<<"ENTER THE NUMBER BRICKS:";
  cin>>n;
  for(int i=1;i<=n;i++)
  {
@@ -73,7 +84,8 @@ int main() {
   cout<<"ENTER THE Y CORDINATE FOR "<<i<<" BRICK:";
   cin>>y;
   b.bricks_constrct(x,y);
- }
- b.print();
+ } */
+// b.print();
+ b.st();
     return 0;
 }
