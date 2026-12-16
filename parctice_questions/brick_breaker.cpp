@@ -22,6 +22,10 @@ public:
         }
     }
   }
+  void bricks_constrct(int x,int y)
+  {
+   arr[x][y] = '1';
+  }
   void print()
   {
      for(int i =0;i<n;i++)
@@ -44,6 +48,10 @@ int main() {
  for(int i=1;i<=n;i++)
  {
   cout<<"ENTER THE X CORDINATE FOR "<<i<<"BRICK:";
+  cin>>x;
+  cout<<"ENTER THE Y CORDINATE FOR "<<i<<"BRICK:";
+  cin>>y;
+  b.bricks_constrct(x,y);
  }
  b.print();
     return 0;
