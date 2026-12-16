@@ -80,46 +80,59 @@ public:
     }
   }
   void rightup(){
+   bool hi = false;
    while(1){
-   if(arr[s][k] == '1'){down();return;}
+   if(arr[s-1][k+1] == '1'){hi = true;}
    if(s -1 != 0 && k +1 != n-1){
    arr[s][k] = ' ';
    arr[s-1][k + 1] = 'O';
-   s--;k++;print();
+   print();
+   if(hi){down();return;}
+   s--;k++;
    }
    else {print();return;}
 }
   }
 void leftup()
 {
+   bool hi = false;
    while(1){
-   if(arr[s][k] == '1'){down();return;}
+   if(arr[s-1][k-1] == '1'){hi = true;}
    if(s -1 != 0 && k -1 != 0){
    arr[s][k] = ' ';
    arr[s-1][k - 1] = 'O';
-   s--;k--;print();
+   print();
+   if(hi){down();return;}
+   s--;k--;
    }
    else {print();return;}
 }}
 void rightdown(){
+   bool hi = false;
    while(1){
-   if(arr[s][k] == '1'){down();return;}
+      
+   if(arr[s+1][k-1] == '1'){hi = true;}
    if(s +1 != n-1 && k -1 != 0){
    arr[s][k] = ' ';
    arr[s+1][k - 1] = 'O';
-   s++;k--;print();
+   print();
+   if(hi){down();return;}
+   s++;k--;
    }
    else {print();return;}
 }
   }
 void leftdown()
 {
+   bool hi = false;
    while(1){
-   if(arr[s][k] == '1'){down();return;}
+   if(arr[s+1][k+1] == '1'){hi = true;}
    if(s +1 != n-1 && k +1 != n-1){
    arr[s][k] = ' ';
    arr[s+1][k + 1] = 'O';
-   s++;k++;print();
+   print();
+   if(hi){down();return;}
+   s++;k++;
    }
    else {print();return;}
 }}
