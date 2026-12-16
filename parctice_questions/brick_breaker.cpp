@@ -87,8 +87,8 @@ public:
    arr[s][k] = ' ';
    arr[s-1][k + 1] = 'O';
    print();
-   if(hi){down();return;}
    s--;k++;
+   if(hi){down();return;}
    }
    else {print();return;}
 }
@@ -102,8 +102,8 @@ void leftup()
    arr[s][k] = ' ';
    arr[s-1][k - 1] = 'O';
    print();
-   if(hi){down();return;}
    s--;k--;
+   if(hi){down();return;}
    }
    else {print();return;}
 }}
@@ -116,8 +116,8 @@ void rightdown(){
    arr[s][k] = ' ';
    arr[s+1][k - 1] = 'O';
    print();
+     s++;k--;
    if(hi){down();return;}
-   s++;k--;
    }
    else {print();return;}
 }
@@ -131,12 +131,15 @@ void leftdown()
    arr[s][k] = ' ';
    arr[s+1][k + 1] = 'O';
    print();
+      s++;k++;
    if(hi){down();return;}
-   s++;k++;
    }
    else {print();return;}
 }}
   void st(){up();}
+  void rs(){
+    rightup();
+  }
 };
 int main() {
  int n,x,y;
@@ -154,8 +157,8 @@ int main() {
   b.bricks_constrct(x,y);
  } */
  b.print();
-b.rightup();
 b.leftup();
+b.rightup();
 //b.rightdown();
 //b.leftdown();
     return 0;
