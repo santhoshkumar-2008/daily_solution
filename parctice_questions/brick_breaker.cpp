@@ -25,7 +25,7 @@ public:
               arr[i][j] = ' ';
         }
     }
-    arr[2][2] ='1';arr[2][3] = '1';arr[2][4] = '1';arr[3][2] = '1';arr[3][3] = '1';arr[3][4] = '1';
+   // arr[2][2] ='1';arr[2][3] = '1';arr[2][4] = '1';arr[3][2] = '1';arr[3][3] = '1';arr[3][4] = '1';
 
   }
   void bricks_constrct(int x,int y)
@@ -139,6 +139,22 @@ void leftdown()
   void st(){up();}
   void rs(){
     rightup();
+    if(s == n-2) {return;}
+    leftup();
+    if(s == n-2) {return;}
+    rightdown();
+    if(s == n-2) {return;}
+    leftdown();
+  }
+  void ls()
+  {
+    leftup();
+    if(s == n-2) {return;}
+    rightup();
+    if(s == n-2) {return;}
+    leftdown();
+    if(s == n-2) {return;}
+    rightdown();
   }
 };
 int main() {
@@ -146,7 +162,7 @@ int main() {
  cout<<"ENTER THE MATRIX SIZE:";
  cin>>n;
  Brick b(n);
- /*cout<<"ENTER THE NUMBER BRICKS:";
+ cout<<"ENTER THE NUMBER BRICKS:";
  cin>>n;
  for(int i=1;i<=n;i++)
  {
@@ -155,11 +171,29 @@ int main() {
   cout<<"ENTER THE Y CORDINATE FOR "<<i<<" BRICK:";
   cin>>y;
   b.bricks_constrct(x,y);
- } */
+ } 
  b.print();
-b.leftup();
-b.rightup();
-//b.rightdown();
-//b.leftdown();
+ while(1)
+ {
+  cout<<"ENTER THE SIDE TO MOVE(st,ls,rs):";
+  string s;
+  cin>>s;
+  if(s == "ls")
+  {
+    b.ls();
+  }
+  else if(s == "st")
+  {
+    b.st();
+  }
+  else if(s =="rs")
+  {
+    b.rs();
+  }
+  else 
+  {
+    break;
+  }
+ }
     return 0;
 }
