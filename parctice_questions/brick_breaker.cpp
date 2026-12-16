@@ -63,11 +63,16 @@ public:
          s++;
       }
       else{
+      if(arr[s-1][k] == 'w')
+      { f = false;arr[s+1][k] = ' ';s++;arr[s][k] = 'O';print();}
+      else
+      {
       if(arr[s+1][k] != 'w')  arr[s+1][k] =' ';
       if(arr[s-1][k] == 'w') f = false;
       arr[s][k] = 'O';
       print(); 
       s--;
+      }
       }
     }
     else
@@ -99,6 +104,7 @@ int main() {
  } */
 // b.print();
  b.st();
+b.st();
 b.st();
     return 0;
 }
