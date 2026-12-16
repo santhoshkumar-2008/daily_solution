@@ -43,7 +43,7 @@ int main() {
  cin>>n;
  for(int i=1;i<=n;i++)
  {
-  cout<<"ENTER THE X CORRTINATE FOR "<<i<<"BRICK:";
+  cout<<"ENTER THE X CORDINATE FOR "<<i<<"BRICK:";
  }
  b.print();
     return 0;
