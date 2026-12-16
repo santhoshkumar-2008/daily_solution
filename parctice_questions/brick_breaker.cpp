@@ -81,6 +81,7 @@ public:
   }
   void rightup(){
    while(1){
+   if(arr[s][k] == '1'){down();return;}
    if(s -1 != 0 && k +1 != n-1){
    arr[s][k] = ' ';
    arr[s-1][k + 1] = 'O';
@@ -89,16 +90,39 @@ public:
    else {print();return;}
 }
   }
-void leftdown()
+void leftup()
 {
    while(1){
+   if(arr[s][k] == '1'){down();return;}
    if(s -1 != 0 && k -1 != 0){
    arr[s][k] = ' ';
    arr[s-1][k - 1] = 'O';
    s--;k--;print();
    }
    else {print();return;}
+}}
+void rightdown(){
+   while(1){
+   if(arr[s][k] == '1'){down();return;}
+   if(s +1 != n-1 && k -1 != 0){
+   arr[s][k] = ' ';
+   arr[s+1][k - 1] = 'O';
+   s++;k--;print();
+   }
+   else {print();return;}
 }
+  }
+void leftdown()
+{
+   while(1){
+   if(arr[s][k] == '1'){down();return;}
+   if(s +1 != n-1 && k +1 != n-1){
+   arr[s][k] = ' ';
+   arr[s+1][k + 1] = 'O';
+   s++;k++;print();
+   }
+   else {print();return;}
+}}
   void st(){up();}
 };
 int main() {
@@ -118,5 +142,8 @@ int main() {
  } */
  b.print();
 b.rightup();
+b.leftup();
+//b.rightdown();
+//b.leftdown();
     return 0;
 }
