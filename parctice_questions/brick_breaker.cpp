@@ -48,13 +48,32 @@ public:
   {
     while(1)
     {
-      if(arr[s-1][k] == '1'){}
+      if(arr[s-1][k] == '1'){ arr[s][k] = ' '; arr[s -1][k] = 'O'; print();return;}
       if(arr[s-1][k] != 'w')
       {
       arr[s][k] = ' ';
       arr[s -1][k] = 'O';
       }
+      print();
       s--;
+    }
+  }
+  void down()
+  {
+   while(1)
+    {
+      //if(arr[s-1][k] == '1'){ arr[s][k] = ' '; arr[s -1][k] = 'O'; print();return;}
+      if(arr[s+1][k] != 'w')
+      {
+      arr[s][k] = ' ';
+      arr[s +1][k] = 'O';
+      print();
+      s++;
+      }
+      else{
+
+         return;
+      }
     }
   }
   void st()
@@ -112,8 +131,10 @@ int main() {
   b.bricks_constrct(x,y);
  } */
 // b.print();
- b.st();
-b.st();
-b.st();
+// b.st();
+//b.st();
+//b.st();
+b.up();
+b.down();
     return 0;
 }
