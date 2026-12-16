@@ -5,46 +5,7 @@ class Brick{
 int n;
 int s,k;
 vector<vector<char>> arr;
-public:
-  Brick(int n)
-  {
-    this->n = n;
-    arr.resize(n,vector<char>(n));
-    for(int i =0;i<n;i++)
-    {
-        for(int j =0;j<n;j++)
-        {
-           if(i ==0 || j == 0||i == n-1 || j == n-1)
-              arr[i][j] = 'w';
-            else if(i == n -2 && n /2 == j){
-               arr[i][j] = 'O';
-               s = i;
-               k = j;
-            }
-            else 
-              arr[i][j] = ' ';
-        }
-    }
-   // arr[2][2] ='1';arr[2][3] = '1';arr[2][4] = '1';arr[3][2] = '1';arr[3][3] = '1';arr[3][4] = '1';
-
-  }
-  void bricks_constrct(int x,int y)
-  {
-   arr[x][y] = '1';
-  }
-  void print()
-  {
-     for(int i =0;i<n;i++)
-    {
-        for(int j =0;j<n;j++)
-        {
-           cout<<arr[i][j]<<" ";
-        }
-        cout<<endl;
-    }
-    cout<<endl;
-  }
-  void up()
+void up()
   {
     while(1)
     {
@@ -90,7 +51,7 @@ public:
    s--;k++;
    if(hi){down();return;}
    }
-   else {print();return;}
+   else {return;}
 }
   }
 void leftup()
@@ -105,7 +66,7 @@ void leftup()
    s--;k--;
    if(hi){down();return;}
    }
-   else {print();return;}
+   else {return;}
 }}
 void rightdown(){
    bool hi = false;
@@ -119,7 +80,7 @@ void rightdown(){
      s++;k--;
    if(hi){down();return;}
    }
-   else {print();return;}
+   else {return;}
 }
   }
 void leftdown()
@@ -134,8 +95,47 @@ void leftdown()
       s++;k++;
    if(hi){down();return;}
    }
-   else {print();return;}
+   else {return;}
 }}
+public:
+  Brick(int n)
+  {
+    this->n = n;
+    arr.resize(n,vector<char>(n));
+    for(int i =0;i<n;i++)
+    {
+        for(int j =0;j<n;j++)
+        {
+           if(i ==0 || j == 0||i == n-1 || j == n-1)
+              arr[i][j] = 'w';
+            else if(i == n -2 && n /2 == j){
+               arr[i][j] = 'O';
+               s = i;
+               k = j;
+            }
+            else 
+              arr[i][j] = ' ';
+        }
+    }
+   // arr[2][2] ='1';arr[2][3] = '1';arr[2][4] = '1';arr[3][2] = '1';arr[3][3] = '1';arr[3][4] = '1';
+
+  }
+  void bricks_constrct(int x,int y)
+  {
+   arr[x][y] = '1';
+  }
+  void print()
+  {
+     for(int i =0;i<n;i++)
+    {
+        for(int j =0;j<n;j++)
+        {
+           cout<<arr[i][j]<<" ";
+        }
+        cout<<endl;
+    }
+    cout<<endl;
+  }
   void st(){up();}
   void rs(){
     rightup();
