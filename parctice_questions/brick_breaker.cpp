@@ -44,6 +44,10 @@ public:
     }
     cout<<endl;
   }
+  void up()
+  {
+
+  }
   void st()
   {
    bool f = true;
@@ -56,9 +60,10 @@ public:
          arr[s+1][k] = ' ';
          print();
          f = false;
+         s++;
       }
       else{
-      if(arr[s+1][k] != 'w')  arr[s+1][k] =' ';
+      if(arr[s][k] != 'w')  {arr[s+1][k] =' '; ;}
       if(arr[s-1][k] == 'w') f = false;
       arr[s][k] = 'O';
       print(); 
@@ -67,7 +72,7 @@ public:
     }
     else
    {
-     if(arr[s][k] == 'w') return;
+     if(arr[s + 1][k] == 'w') return;
       arr[s][k] = '0';
       if(arr[s-1][k] != '1') arr[s-1][k] = ' ';
       print();
@@ -94,5 +99,6 @@ int main() {
  } */
 // b.print();
  b.st();
+// b.st();
     return 0;
 }
