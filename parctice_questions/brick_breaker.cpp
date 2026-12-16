@@ -3,6 +3,7 @@
 using namespace std;
 class Brick{
 int n;
+int s,k;
 vector<vector<char>> arr;
 public:
   Brick(int n)
@@ -15,12 +16,16 @@ public:
         {
            if(i ==0 || j == 0||i == n-1 || j == n-1)
               arr[i][j] = 'w';
-            else if(i == n -2 && n /2 == j)
+            else if(i == n -2 && n /2 == j){
                arr[i][j] = 'O';
+               s = i;
+               k = j;
+            }
             else 
               arr[i][j] = ' ';
         }
     }
+
   }
   void bricks_constrct(int x,int y)
   {
@@ -37,6 +42,22 @@ public:
         cout<<endl;
     }
   }
+  void st()
+  {
+    while(1)
+    {
+      if(arr[s][k] == '1')
+      {
+         arr[s][k] = 'O';
+         print();
+         return;
+      }
+      arr[s][k] =' ';
+      arr[s][k] = 'O';
+      print(); 
+      s--;
+    }
+  }
 };
 int main() {
  int n,x,y;
@@ -47,9 +68,9 @@ int main() {
  cin>>n;
  for(int i=1;i<=n;i++)
  {
-  cout<<"ENTER THE X CORDINATE FOR "<<i<<"BRICK:";
+  cout<<"ENTER THE X CORDINATE FOR "<<i<<" BRICK:";
   cin>>x;
-  cout<<"ENTER THE Y CORDINATE FOR "<<i<<"BRICK:";
+  cout<<"ENTER THE Y CORDINATE FOR "<<i<<" BRICK:";
   cin>>y;
   b.bricks_constrct(x,y);
  }
