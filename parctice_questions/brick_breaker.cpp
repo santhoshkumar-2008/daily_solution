@@ -48,14 +48,20 @@ public:
   {
     while(1)
     {
-      if(arr[s-1][k] == '1'){ arr[s][k] = ' '; arr[s -1][k] = 'O'; print();return;}
+      if(arr[s-1][k] == '1'){ arr[s][k] = ' '; arr[s -1][k] = 'O';s--; print();down();return;}
       if(arr[s-1][k] != 'w')
       {
       arr[s][k] = ' ';
       arr[s -1][k] = 'O';
-      }
       print();
       s--;
+      }
+      else
+      {
+         down();
+         return;
+      }
+     
     }
   }
   void down()
@@ -70,50 +76,15 @@ public:
       print();
       s++;
       }
-      else{
-
-         return;
-      }
+      else{ return;}
     }
   }
-  void st()
-  {
-   bool f = true;
-    while(1)
-    {
-      if(f){
-      if(arr[s][k] == '1')
-      {
-         arr[s][k] = 'O';
-         arr[s+1][k] = ' ';
-         print();
-         f = false;
-         s++;
-      }
-      else{
-      if(arr[s-1][k] == 'w')
-      { f = false;arr[s+1][k] = ' ';arr[s][k] = 'O';print();s++;}
-      else
-      {
-      if(arr[s+1][k] != 'w')  arr[s+1][k] =' ';
-      if(arr[s-1][k] == 'w') f = false;
-      arr[s][k] = 'O';
-      print(); 
-      s--;
-      }
-      }
-    }
-    else
-   {
-      arr[s][k] = 'O';
-      arr[s-1][k] = ' ';
-      print();
-      if(arr[s + 1][k] == 'w') {arr[s-1][k] = ' ';return;}
-      s++;
-   }
-   }
-   
+  void right(){
+   if()
+   arr[s][k] = ' ';
+   arr[s-1][k + 1] = 'O';
   }
+  void st(){up();}
 };
 int main() {
  int n,x,y;
@@ -130,11 +101,9 @@ int main() {
   cin>>y;
   b.bricks_constrct(x,y);
  } */
-// b.print();
-// b.st();
-//b.st();
-//b.st();
-b.up();
-b.down();
+ b.print();
+b.st();
+b.st();
+b.st();
     return 0;
 }
