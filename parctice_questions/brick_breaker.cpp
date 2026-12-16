@@ -55,22 +55,23 @@ public:
          arr[s][k] = 'O';
          arr[s+1][k] = ' ';
          print();
-         bool f = false;
-         s++;
+         f = false;
       }
+      else{
       if(arr[s+1][k] != 'w')  arr[s+1][k] =' ';
       if(arr[s-1][k] == 'w') f = false;
       arr[s][k] = 'O';
       print(); 
       s--;
+      }
     }
     else
    {
-      s++;
      if(arr[s][k] == 'w') return;
       arr[s][k] = '0';
-      arr[s-1][k] = ' ';
+      if(arr[s-1][k] != '1') arr[s-1][k] = ' ';
       print();
+      s++;
    }
    }
    
