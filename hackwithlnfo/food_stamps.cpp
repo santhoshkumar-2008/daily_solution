@@ -20,9 +20,12 @@ int arr[a];
    for(int i=0;i<b;i++)
    {
     auto top = p.top();
-    
+    if(top.first <=0 ) break;
     sum+=top.first;
+    p.pop();
     top.first -= top.second;
+    p.emplace(top.first,top.second);
    }
+   cout<<sum;
     return 0;
 }
