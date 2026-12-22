@@ -12,6 +12,7 @@ public class 1023A{
       }
       if(a < b)
       {
+         int c = b - a;
          
       }
       else
