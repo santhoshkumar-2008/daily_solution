@@ -10,43 +10,24 @@ public class P831A{
             arr[i] = sc.nextInt();
         }
         int i =0;
-        for(int j = i;j < a-1;j++)
+        for(int j = 1;j < a;j++)
         {
-            if(arr[j] < arr[j+1])
+            i = j;
+            if(arr[j-1] > arr[j])
             {
-                i++;
+                break;
             }
-            else
+        }
+        for(int j = i;j < a;j++)
+        {
+            i = j;
+            if(arr[j-1] < arr[j])
             {
                 i++;
                 break;
             }
         }
-        for(int j = i;j < a-1;j++)
-        {
-            if(arr[j] == arr[j+1])
-            {
-                i++;
-            }
-            else
-            {
-                i++;
-                break;
-            }
-        }
-        for(int j = i;j < a-1;j++)
-        {
-            if(arr[j] > arr[j+1])
-            {
-                i++;
-            }
-            else
-            {
-                i++;
-                break;
-            }
-        }
-        if(i != a-2)
+        if(i != a-1)
         {
             System.out.println("NO");
         }
