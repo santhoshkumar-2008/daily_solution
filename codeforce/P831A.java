@@ -9,11 +9,16 @@ public class P831A{
         {
             arr[i] = sc.nextInt();
         }
+        if(a == 1) 
+        {
+            System.out.println("YES");
+            return;
+        }
         int i =0;
         for(int j = 1;j < a;j++)
         {
             i = j;
-            if(arr[j-1] > arr[j])
+            if(arr[j-1] >= arr[j])
             {
                 break;
             }
